@@ -7,7 +7,9 @@ The idea behind this project is simple: instead of asking a language model to an
 CampusHelp AI was built as a learning project to understand the different parts of a RAG pipeline — preparing a knowledge base, retrieving relevant information in different ways, passing that information to an LLM, and displaying the result through a simple interface.
 
 ## Demo
-**Video walkthrough:** 
+**Video walkthrough:** https://drive.google.com/drive/folders/1wBul_EwfnZQkZRBZy7_wtEg8z3IMP0Pp?usp=drive_link
+
+{ The voiceover is inaudible hence i will write the explaination, the given video , the first example is to mainly demonstrate the difference between rag and no rag and semantic and keyword , the second to show the differneces in the hybrid semantic an dkeywork based retreival , note the keyword based retrieval uses BM25 , the semantic based retreival uses sentence transformers , and the hybrid one uses rrf , overall all these retreival methods ar eused to retreive the required chunks submitted to the llm using rag to maintain relavence }
 
 ## Application Preview
 
